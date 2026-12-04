@@ -101,6 +101,12 @@ function scoreEffort(effort = {}) {
   };
 }
 
+// Efforts taken offline (nuked) leave the headline, unless the owner kept their progress
+// (nuked.keepScore: Belobug). Same rule as countsInHeadline() in portwatch-vi's scoring.js.
+function countsInHeadline(e) {
+  return !e.nuked || e.nuked.keepScore === true;
+}
+
 function isPrivateBuild(e) {
   return !(typeof e.repo === 'string' && e.repo.includes('/'));
 }
@@ -129,7 +135,7 @@ export async function onRequestGet() {
     const efforts = Array.isArray(data.efforts) ? data.efforts : [];
     const nameById = new Map(efforts.map((e) => [e.id, e.name]));
 
-    const all = efforts.filter((e) => !e.nuked);
+    const all = efforts.filter(countsInHeadline);
     const ranked = all
       .map((e) => ({ e, ...scoreEffort(e) }))
       .sort((a, b) => b.score - a.score || ((b.e.stats && b.e.stats.stars) || 0) - ((a.e.stats && a.e.stats.stars) || 0));
