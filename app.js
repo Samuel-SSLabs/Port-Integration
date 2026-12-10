@@ -96,7 +96,6 @@ const LOCAL_COVERS_MANIFEST = [
   "ac4-port-pc",
   "acfa-port-pc",
   "acgc-pc-port-pc",
-  "adam-pc",
   "aikatore-recvx-enhanced-recomp",
   "alexbeavs-ps1-ports-parasite-eve-recomp",
   "alexbeavs-ps1-ports-syphon-filter-2-recomp",
@@ -114,12 +113,10 @@ const LOCAL_COVERS_MANIFEST = [
   "battletanx-global-assault-pc-port-pc",
   "beatrixzy-pgr4-recomp",
   "beetlerecomp-pc",
-  "belmantegu-supermariowonderrecomp-pc",
   "birabittoh-eternalsonatareprise",
   "birabittoh-kameorepowered",
   "birabittoh-nocturnerecomp",
   "black-fps-pc",
-  "blackdefinitivehdpc-pc",
   "bloodborne-recomp-native",
   "bloodborne-supermedo-pc",
   "bloodborne_mac_port-pc",
@@ -186,14 +183,12 @@ const LOCAL_COVERS_MANIFEST = [
   "faligame-lost-odyssey-hd-remaster",
   "fci-recomp-pc",
   "fear360-recomp-pc",
-  "fefw-recomp-pc",
   "felipeprado0-gow3-pc",
   "fifa-street-pc-port-pc",
   "fighting-force-pc",
   "finesthourremastered-pc",
   "flow-ps3-port-pc",
   "fm3-regpu-pc",
-  "forza-horizon-2-azimuth",
   "forza-horizon-recomp",
   "frankhun88453-cod3recomp",
   "gauntlet-dark-legacy-pc-port-pc",
@@ -212,7 +207,6 @@ const LOCAL_COVERS_MANIFEST = [
   "gow-psp-recomp-pc",
   "gr2_pc-pc",
   "gr2port-pc",
-  "gran-turismo-sport-rygt-pc",
   "gt5-recomp-pc",
   "gta-lcs-recomp",
   "gta-stories-recompiled-pc",
@@ -253,7 +247,6 @@ const LOCAL_COVERS_MANIFEST = [
   "liberty-pro-max-pc",
   "lichii-pc",
   "lichii-sharkiix-version-pc",
-  "lichii-trz-pc",
   "linkssy2-darkwatchdarkeredition-pc",
   "linkssy2-roadrash64recompiled",
   "littlebigplanet-3---pc",
@@ -300,7 +293,6 @@ const LOCAL_COVERS_MANIFEST = [
   "novapowers0-bloodyroar2recomp",
   "novapowers0-dbz-budokai-3-hd-collection",
   "odin-sphere-leifthrasir-pc-pc",
-  "oogiesrevengerecompiled-pc",
   "opencmr2-pc",
   "opencommunityedition-opence",
   "opengoal-jak-project",
@@ -323,7 +315,6 @@ const LOCAL_COVERS_MANIFEST = [
   "pilotwings-64-recomp-pc",
   "piratesatworldsendrecomp-pc",
   "pokemon-xd-pc-port-pc",
-  "pokopia-native-pc",
   "pommy-recomp-pc",
   "portingpete-black-2006-recomp",
   "prj-gd-engine-pc",
@@ -334,7 +325,6 @@ const LOCAL_COVERS_MANIFEST = [
   "ps3nhllegacyrecomp-pc",
   "pt-pc-native",
   "racing-8-dx-recomp-pc",
-  "rage-racer-pc-pc",
   "rage-wars-recompiled-pc",
   "rampage-pc",
   "recompia-pc",
@@ -350,8 +340,6 @@ const LOCAL_COVERS_MANIFEST = [
   "roll-away-psx-pc-recomp-pc",
   "rush2049-recomp-pc",
   "sacredstonesrecomp-pc",
-  "sal063-ac6-recomp",
-  "sal063-ace-combat-x-recompilation",
   "sampreeth004-nfs-carbon-recomp",
   "sanctuaryport-pc",
   "saulob-geometry-wars-retro-evolved-2-recompiled",
@@ -396,7 +384,6 @@ const LOCAL_COVERS_MANIFEST = [
   "stuntman-pc-pc",
   "super-mario-64-pc",
   "super-mario-odyssey-decomp",
-  "super-mario-sunshine-pc",
   "super-odyssey-pc-recomp-pc",
   "supermedo-wet-recomp",
   "swaymun-ac-recomp-pc",
@@ -451,7 +438,6 @@ const LOCAL_COVERS_MANIFEST = [
   "worlddriverchampionship-recomp-pc",
   "wwe-allstars-recomp-pc",
   "xmd-recompiled-pc",
-  "yakuza-dead-souls-recomp-pc",
   "yakuza-kenzan-recomp-pc",
   "yestermester-thesimpsonsgamerecomp",
   "zaps166-nfsiise",
@@ -1409,29 +1395,6 @@ const PORTS_DATABASE = [
     ]
   },
   {
-    "id": "fefw-recomp-pc",
-    "nome": "Fire Emblem: Fortune's Weave (FEFW Recomp)",
-    "console": "Switch",
-    "consoleNome": "Nintendo Switch",
-    "codigoJogo": "Switch-FEFW",
-    "status": "Totalmente Jogável",
-    "statusTipo": "jogavel",
-    "repo": "Goldoire/fefw-recomp",
-    "repoUrl": "https://github.com/Goldoire/fefw-recomp",
-    "descricao": "Port nativo para Windows PC de Fire Emblem: Fortune's Weave por recompilação estática com gráficos aprimorados.",
-    "termoBuscaCapa": "Fire_Emblem:_Three_Houses",
-    "capaManual": null,
-    "dataAtualizacao": "2026-11-13T21:22:26Z",
-    "stars": 717,
-    "versaoPadrao": "v0.2.0",
-    "tags": [
-      "PC",
-      "AutoDiscover",
-      "Binário Disponível",
-      "C++"
-    ]
-  },
-  {
     "id": "ng2recomp-pc",
     "nome": "Ninja Gaiden II (NG2 Recomp)",
     "console": "XBOX360",
@@ -1638,29 +1601,6 @@ const PORTS_DATABASE = [
     ]
   },
   {
-    "id": "pokopia-native-pc",
-    "nome": "Pokémon Pokopia (Native PC)",
-    "console": "Switch",
-    "consoleNome": "Nintendo Switch",
-    "codigoJogo": "SWITCH-POKOPIA",
-    "status": "Em Desenvolvimento Ativo",
-    "statusTipo": "wip",
-    "repo": "xFractals/pokopia-native",
-    "repoUrl": "https://github.com/xFractals/pokopia-native",
-    "descricao": "Construção de Pokémon Pokopia para execução nativa no Windows, Mac e iOS a partir de dump próprio, com suporte a multijogador e saves cruzados.",
-    "termoBuscaCapa": "Pokémon_Pokopia",
-    "capaManual": null,
-    "dataAtualizacao": "2026-11-09T10:41:29Z",
-    "stars": 468,
-    "versaoPadrao": "v1.4.0",
-    "tags": [
-      "Switch",
-      "AutoDiscover",
-      "Binário Disponível",
-      "C"
-    ]
-  },
-  {
     "id": "srw64-recomp-pc",
     "nome": "Super Robot Wars 64 (SRW64 Recomp)",
     "console": "N64",
@@ -1730,29 +1670,6 @@ const PORTS_DATABASE = [
     ]
   },
   {
-    "id": "adam-pc",
-    "nome": "Neon Genesis Evangelion (Adam Recomp)",
-    "console": "N64",
-    "consoleNome": "Nintendo 64",
-    "codigoJogo": "NUS-NEVJ",
-    "status": "Em Desenvolvimento Ativo",
-    "statusTipo": "wip",
-    "repo": "evaa-01/adam",
-    "repoUrl": "https://github.com/evaa-01/adam",
-    "descricao": "Port nativo para PC do jogo de luta e aventura 3D Neon Genesis Evangelion do Nintendo 64 via recompilação estática com áudio e vídeo de alta fidelidade.",
-    "termoBuscaCapa": "Neon_Genesis_Evangelion_(video_game)",
-    "capaManual": null,
-    "dataAtualizacao": "2026-10-13T16:30:30Z",
-    "stars": 15,
-    "versaoPadrao": "0.1.1",
-    "tags": [
-      "N64",
-      "AutoDiscover",
-      "Binário Disponível",
-      "C++"
-    ]
-  },
-  {
     "id": "sonic06-recomp-pc",
     "nome": "Sonic the Hedgehog (2006 Recomp)",
     "console": "PS3",
@@ -1814,29 +1731,6 @@ const PORTS_DATABASE = [
     "dataAtualizacao": "2026-11-07T02:43:07Z",
     "stars": 86,
     "versaoPadrao": "sharkiix-v3.1.1",
-    "tags": [
-      "Switch",
-      "AutoDiscover",
-      "C++",
-      "Port Nativo"
-    ]
-  },
-  {
-    "id": "lichii-trz-pc",
-    "nome": "Lichii (TRZ Version)",
-    "console": "Switch",
-    "consoleNome": "Nintendo Switch",
-    "codigoJogo": "SWITCH2-LICHII-TRZ",
-    "status": "Em Desenvolvimento Ativo",
-    "statusTipo": "wip",
-    "repo": "HugoTRZ/Lichii-TRZ",
-    "repoUrl": "https://github.com/HugoTRZ/Lichii-TRZ",
-    "descricao": "Versão do ecossistema Lichii adaptada para otimizações de compilação cruzada e testes de renderizadores Vulkan.",
-    "termoBuscaCapa": "Nintendo_Switch",
-    "capaManual": null,
-    "dataAtualizacao": "2026-11-06T00:08:35Z",
-    "stars": 0,
-    "versaoPadrao": "trz-oot-build7",
     "tags": [
       "Switch",
       "AutoDiscover",
@@ -3036,29 +2930,6 @@ const PORTS_DATABASE = [
     ]
   },
   {
-    "id": "oogiesrevengerecompiled-pc",
-    "nome": "The Nightmare Before Christmas: Oogie's Revenge",
-    "console": "XBOX",
-    "consoleNome": "Xbox Clássico",
-    "codigoJogo": "42560004",
-    "status": "Totalmente Jogável",
-    "statusTipo": "jogavel",
-    "repo": "josiahg2502-glitch/OogiesRevengeRecompiled",
-    "repoUrl": "https://github.com/josiahg2502-glitch/OogiesRevengeRecompiled",
-    "descricao": "Port nativo de The Nightmare Before Christmas: Oogie's Revenge (Xbox) via recompilação estática com suporte a 4K, 120 FPS e ultrawide.",
-    "termoBuscaCapa": "The_Nightmare_Before_Christmas:_Oogie's_Revenge",
-    "capaManual": null,
-    "dataAtualizacao": "2026-10-23T14:14:12Z",
-    "stars": 34,
-    "versaoPadrao": "v1.0.1",
-    "tags": [
-      "XBOX",
-      "AutoDiscover",
-      "Binário Disponível",
-      "C++"
-    ]
-  },
-  {
     "id": "ufc4-pc-port-pc",
     "nome": "EA Sports UFC 4",
     "console": "PS4",
@@ -3357,29 +3228,6 @@ const PORTS_DATABASE = [
       "AutoDiscover",
       "C++",
       "Port Nativo"
-    ]
-  },
-  {
-    "id": "blackdefinitivehdpc-pc",
-    "nome": "BLACK (Definitive HD)",
-    "console": "XBOX",
-    "consoleNome": "Xbox Clássico",
-    "codigoJogo": "45410083",
-    "status": "Totalmente Jogável",
-    "statusTipo": "jogavel",
-    "repo": "euspring1/BlackDefinitiveHDPC",
-    "repoUrl": "https://github.com/euspring1/BlackDefinitiveHDPC",
-    "descricao": "Unofficial native Windows port of BLACK (Xbox, NTSC-U): up to 240 fps, HD resolution and textures, extended draw distance, full keyboard/mouse or controller support, English and Brazilian Portuguese, all set in the game's own menus. Runs your own copy of the game; no game data included.",
-    "termoBuscaCapa": "Black_(video_game)",
-    "capaManual": null,
-    "dataAtualizacao": "2026-10-21T06:33:15Z",
-    "stars": 13,
-    "versaoPadrao": "V1.3",
-    "tags": [
-      "XBOX",
-      "AutoDiscover",
-      "Binário Disponível",
-      "C++"
     ]
   },
   {
@@ -3803,30 +3651,6 @@ const PORTS_DATABASE = [
     ]
   },
   {
-    "id": "gran-turismo-sport-rygt-pc",
-    "nome": "Gran Turismo Sport (RyGT)",
-    "console": "PS4",
-    "consoleNome": "PlayStation 4",
-    "codigoJogo": "CUSA03220",
-    "status": "Totalmente Jogável",
-    "statusTipo": "jogavel",
-    "repo": "mlgprorektm8/RyGT",
-    "repoUrl": "https://github.com/mlgprorektm8/RyGT",
-    "descricao": "Port nativo de Gran Turismo Sport (PS4) para Windows via Ryty com renderizador Vulkan shadGT, com suporte a corridas completas, splitscreen para 4 jogadores e alta taxa de quadros.",
-    "termoBuscaCapa": "Gran Turismo Sport",
-    "capaManual": null,
-    "dataAtualizacao": "2026-10-18T13:24:27Z",
-    "stars": 102,
-    "versaoPadrao": "gt-sport-2026-10-18",
-    "tags": [
-      "PS4",
-      "Ryty",
-      "Vulkan",
-      "Binário Disponível",
-      "C++"
-    ]
-  },
-  {
     "id": "flow-ps3-port-pc",
     "nome": "flOw (PS3 Native Port)",
     "console": "PS3",
@@ -3847,29 +3671,6 @@ const PORTS_DATABASE = [
       "Recomp",
       "thatgamecompany",
       "C++"
-    ]
-  },
-  {
-    "id": "yakuza-dead-souls-recomp-pc",
-    "nome": "Yakuza: Dead Souls",
-    "console": "PS3",
-    "consoleNome": "PlayStation 3",
-    "codigoJogo": "BLUS-30826",
-    "status": "Em Desenvolvimento",
-    "statusTipo": "dev",
-    "repo": "canersaka/Yakuza-Dead-Souls-Recompiled",
-    "repoUrl": "https://github.com/canersaka/Yakuza-Dead-Souls-Recompiled",
-    "descricao": "Projeto de recompilação estática de Yakuza: Dead Souls (Ryu ga Gotoku OF THE END) do PlayStation 3 para PC.",
-    "termoBuscaCapa": "Yakuza: Dead Souls",
-    "capaManual": null,
-    "dataAtualizacao": "2026-10-16T21:57:24Z",
-    "stars": 48,
-    "versaoPadrao": "v0.1.0",
-    "tags": [
-      "PS3",
-      "Recomp",
-      "SEGA",
-      "C"
     ]
   },
   {
@@ -4102,30 +3903,6 @@ const PORTS_DATABASE = [
       "Binário Disponível",
       "C++",
       "Nintendo"
-    ]
-  },
-  {
-    "id": "rage-racer-pc-pc",
-    "nome": "Rage Racer",
-    "console": "PS1",
-    "consoleNome": "PlayStation 1",
-    "codigoJogo": "SLUS-00401",
-    "status": "Em Desenvolvimento Ativo",
-    "statusTipo": "wip",
-    "repo": "khasinski/rage-racer-pc",
-    "repoUrl": "https://github.com/khasinski/rage-racer-pc",
-    "descricao": "Port nativo para PC do clássico de corrida Rage Racer (PS1) da Namco, rodando nativamente em sistemas modernos.",
-    "termoBuscaCapa": "Rage_Racer",
-    "capaManual": null,
-    "dataAtualizacao": "2026-11-05T17:25:13Z",
-    "stars": 148,
-    "versaoPadrao": "0.6.15-alpha",
-    "tags": [
-      "PS1",
-      "AutoDiscover",
-      "Binário Disponível",
-      "C++",
-      "Namco"
     ]
   },
   {
@@ -5529,31 +5306,6 @@ const PORTS_DATABASE = [
     ]
   },
   {
-    "id": "forza-horizon-2-azimuth",
-    "nome": "Forza Horizon 2 (Azimuth Loader)",
-    "console": "XONE",
-    "consoleNome": "Xbox One",
-    "codigoJogo": "FH2-AZIMUTH",
-    "status": "Totalmente Jogável",
-    "statusTipo": "jogavel",
-    "repo": "almost-there-games/azimuth",
-    "repoUrl": "https://almost-there-games.itch.io/azimuth",
-    "descricao": "Camada de compatibilidade e loader nativo para rodar a versão de Xbox One de Forza Horizon 2 diretamente no PC (Windows / Steam Deck) via DirectX 12 a 60 FPS.",
-    "termoBuscaCapa": "Forza_Horizon_2",
-    "capaManual": null,
-    "dataAtualizacao": "2026-10-15T00:00:00Z",
-    "stars": 920,
-    "versaoPadrao": "v1.0.0.64",
-    "tags": [
-      "XONE",
-      "Xbox One",
-      "Azimuth",
-      "DirectX 12",
-      "Playground Games",
-      "60 FPS"
-    ]
-  },
-  {
     "id": "sonic-unleashed-recomp",
     "nome": "Sonic Unleashed (Unleashed Recompiled)",
     "console": "XBOX360",
@@ -6383,30 +6135,6 @@ const PORTS_DATABASE = [
     ]
   },
   {
-    "id": "super-mario-sunshine-pc",
-    "nome": "Super Mario Sunshine PC Port",
-    "console": "Nintendo",
-    "consoleNome": "Nintendo GameCube",
-    "codigoJogo": "DOL-GMSE",
-    "status": "Totalmente Jogável",
-    "statusTipo": "jogavel",
-    "repo": "TekRantGaming/sms-pc-port",
-    "repoUrl": "https://github.com/TekRantGaming/sms-pc-port",
-    "descricao": "Port nativo de Super Mario Sunshine com suporte a 60 FPS, widescreen panorâmico, launcher customizado e melhorias de textura.",
-    "termoBuscaCapa": "Super_Mario_Sunshine",
-    "capaManual": null,
-    "dataAtualizacao": "2026-10-17T05:57:00Z",
-    "stars": 200,
-    "versaoPadrao": "v1.4.1",
-    "tags": [
-      "GameCube",
-      "Nintendo",
-      "Mario",
-      "60 FPS",
-      "Widescreen"
-    ]
-  },
-  {
     "id": "zelda-alttp-zelda3",
     "nome": "The Legend of Zelda: A Link to the Past (zelda3)",
     "console": "Nintendo",
@@ -6553,30 +6281,6 @@ const PORTS_DATABASE = [
       "Street Fighter",
       "CPS-2",
       "Fighting"
-    ]
-  },
-  {
-    "id": "sal063-ac6-recomp",
-    "nome": "Ace Combat 6: Fires of Liberation",
-    "console": "XBOX360",
-    "consoleNome": "Xbox 360",
-    "codigoJogo": "X360-AC6",
-    "status": "Em Desenvolvimento Ativo",
-    "statusTipo": "wip",
-    "repo": "sal063/AC6_recomp",
-    "repoUrl": "https://github.com/sal063/AC6_recomp",
-    "descricao": "Recompilação estática de Ace Combat 6 via XenonRecomp para PC. Permite voar em 60/120 FPS sem lag de emulação pesada.",
-    "termoBuscaCapa": "Ace_Combat_6:_Fires_of_Liberation",
-    "capaManual": null,
-    "dataAtualizacao": "2026-08-17T20:00:51Z",
-    "stars": 616,
-    "versaoPadrao": "v1.0.0-beta.2",
-    "tags": [
-      "Xbox 360",
-      "Flight Sim",
-      "Bandai Namco",
-      "XenonRecomp",
-      "60FPS"
     ]
   },
   {
@@ -8670,29 +8374,6 @@ const PORTS_DATABASE = [
     ]
   },
   {
-    "id": "sal063-ace-combat-x-recompilation",
-    "nome": "Ace Combat X: Skies of Deception",
-    "console": "PSP",
-    "consoleNome": "PlayStation Portable",
-    "codigoJogo": "ULUS-10176",
-    "status": "Totalmente Jogável",
-    "statusTipo": "jogavel",
-    "repo": "sal063/Ace-Combat-X-Recompilation",
-    "repoUrl": "https://github.com/sal063/Ace-Combat-X-Recompilation",
-    "descricao": "Port nativo de Ace Combat X do PSP para PC com controles de voo refinados, suporte a alta resolução e 60 FPS.",
-    "termoBuscaCapa": "Ace_Combat_X:_Skies_of_Deception",
-    "capaManual": null,
-    "dataAtualizacao": "2026-08-28T19:20:41Z",
-    "stars": 112,
-    "versaoPadrao": "V1.5-release",
-    "tags": [
-      "PSP",
-      "Bandai Namco",
-      "Flight Combat",
-      "Ace Combat"
-    ]
-  },
-  {
     "id": "peiikai-lasrecomp",
     "nome": "The Legend of Zelda: Link's Awakening (LAS Recomp)",
     "console": "Switch",
@@ -9218,29 +8899,6 @@ const PORTS_DATABASE = [
       "Super FX2",
       "Recomp",
       "C"
-    ]
-  },
-  {
-    "id": "belmantegu-supermariowonderrecomp-pc",
-    "nome": "Super Mario Bros. Wonder",
-    "console": "Switch",
-    "consoleNome": "Nintendo Switch",
-    "codigoJogo": "010015100B5B4000",
-    "status": "Em Desenvolvimento Ativo",
-    "statusTipo": "wip",
-    "repo": "belmantegu/SuperMarioWonderRecomp",
-    "repoUrl": "https://github.com/belmantegu/SuperMarioWonderRecomp",
-    "descricao": "Port nativo de Super Mario Bros. Wonder para PC via recompilação estática. Requer dump do jogo original para compilação e execução.",
-    "termoBuscaCapa": "Super_Mario_Bros._Wonder",
-    "capaManual": null,
-    "dataAtualizacao": "2026-10-24T18:00:00Z",
-    "stars": 88,
-    "versaoPadrao": "v0.1.0",
-    "tags": [
-      "Switch",
-      "Recompilação",
-      "Binário Disponível",
-      "C++"
     ]
   },
   {
