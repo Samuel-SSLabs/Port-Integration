@@ -466,7 +466,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Orbitals",
     "capaManual": null,
     "dataAtualizacao": "2026-12-11T15:17:24Z",
-    "stars": 256,
+    "stars": 258,
     "versaoPadrao": "v0.1.7.5",
     "tags": [
       "PC",
@@ -488,9 +488,9 @@ const PORTS_DATABASE = [
     "descricao": "Native Windows port of Gran Turismo 4, built on the gt4-decomp decompilation. No game data included.",
     "termoBuscaCapa": "Gran Turismo 4 ReGPU",
     "capaManual": null,
-    "dataAtualizacao": "2026-12-16T00:16:32Z",
-    "stars": 72,
-    "versaoPadrao": "v0.7.1-beta",
+    "dataAtualizacao": "2026-12-16T11:58:08Z",
+    "stars": 75,
+    "versaoPadrao": "v0.7.3-beta",
     "tags": [
       "PC",
       "AutoDiscover",
@@ -511,9 +511,9 @@ const PORTS_DATABASE = [
     "descricao": "Alien Trilogy: Enhanced Version - a native Windows port of Alien Trilogy (1996) with new modes. Bring your own PS1 disc; no game files included.",
     "termoBuscaCapa": "Alien Trilogy",
     "capaManual": null,
-    "dataAtualizacao": "2026-12-10T16:31:02Z",
+    "dataAtualizacao": "2026-12-16T17:39:55Z",
     "stars": 67,
-    "versaoPadrao": "v0.9.7.1-beta",
+    "versaoPadrao": "v0.9.8-beta",
     "tags": [
       "PS1",
       "AutoDiscover",
@@ -535,7 +535,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "RogueSquadron64Recomp",
     "capaManual": null,
     "dataAtualizacao": "2026-12-15T18:58:56Z",
-    "stars": 128,
+    "stars": 130,
     "versaoPadrao": "v1.0.4",
     "tags": [
       "N64",
@@ -603,7 +603,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Gtav Nx",
     "capaManual": null,
     "dataAtualizacao": "2026-12-16T07:56:49Z",
-    "stars": 91,
+    "stars": 93,
     "versaoPadrao": "v0.2.0",
     "tags": [
       "Switch",
@@ -671,7 +671,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Shizzo3",
     "capaManual": null,
     "dataAtualizacao": "2026-11-28T19:28:25Z",
-    "stars": 77,
+    "stars": 78,
     "versaoPadrao": "v0.8.2",
     "tags": [
       "XBOX",
@@ -740,7 +740,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "GTA6 Archive",
     "capaManual": null,
     "dataAtualizacao": "2026-12-14T03:24:46Z",
-    "stars": 113,
+    "stars": 116,
     "versaoPadrao": "launcher-v1.14.1",
     "tags": [
       "PC",
@@ -854,9 +854,9 @@ const PORTS_DATABASE = [
     "descricao": "Native PC port of God of War and God of War II from the PS3 God of War Collection, decompiled to C++. Bring your own copy. https://discord.gg/2uVGhvhZNQ",
     "termoBuscaCapa": "Gowc",
     "capaManual": null,
-    "dataAtualizacao": "2026-12-15T21:30:51Z",
-    "stars": 223,
-    "versaoPadrao": "v0.1.9",
+    "dataAtualizacao": "2026-12-16T17:52:54Z",
+    "stars": 229,
+    "versaoPadrao": "v0.1.10",
     "tags": [
       "PS3",
       "AutoDiscover",
@@ -878,7 +878,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Motorstorm Apocalypse",
     "capaManual": null,
     "dataAtualizacao": "2026-12-02T10:52:44Z",
-    "stars": 24,
+    "stars": 25,
     "versaoPadrao": "v0.3.0",
     "tags": [
       "PS3",
@@ -924,7 +924,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Metal_Gear_Solid:_The_Twin_Snakes",
     "capaManual": null,
     "dataAtualizacao": "2026-12-13T04:31:00Z",
-    "stars": 383,
+    "stars": 385,
     "versaoPadrao": "v1.1.3",
     "tags": [
       "GC",
@@ -946,9 +946,9 @@ const PORTS_DATABASE = [
     "descricao": "Alien Trilogy: Remastered — port nativo para Windows do clássico de PS1 (1996) com novos modos e melhorias visuais. Requer disco próprio.",
     "termoBuscaCapa": "Alien_Trilogy",
     "capaManual": null,
-    "dataAtualizacao": "2026-12-10T16:31:02Z",
+    "dataAtualizacao": "2026-12-16T17:39:55Z",
     "stars": 67,
-    "versaoPadrao": "v0.9.7.1-beta",
+    "versaoPadrao": "v0.9.8-beta",
     "tags": [
       "PS1",
       "AutoDiscover",
@@ -969,9 +969,9 @@ const PORTS_DATABASE = [
     "descricao": "Recompilação em desenvolvimento de Forza Motorsport 3 (Xbox 360) utilizando ReGPU e XenonRecomp.",
     "termoBuscaCapa": "Forza_Motorsport_3",
     "capaManual": null,
-    "dataAtualizacao": "2026-12-05T10:32:04Z",
+    "dataAtualizacao": "2026-12-16T17:16:29Z",
     "stars": 15,
-    "versaoPadrao": "v0.46.3-beta",
+    "versaoPadrao": "v0.46.4-beta",
     "tags": [
       "XBOX360",
       "AutoDiscover",
@@ -993,7 +993,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Dark_Cloud",
     "capaManual": null,
     "dataAtualizacao": "2026-12-14T01:12:34Z",
-    "stars": 26,
+    "stars": 27,
     "versaoPadrao": "v0.8.5",
     "tags": [
       "PS2",
@@ -1039,7 +1039,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "MotorStorm:_Arctic_Edge",
     "capaManual": null,
     "dataAtualizacao": "2026-12-03T16:47:28Z",
-    "stars": 28,
+    "stars": 29,
     "versaoPadrao": "v0.6.0HF",
     "tags": [
       "PS2",
@@ -1085,7 +1085,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": ".hack//Versus",
     "capaManual": null,
     "dataAtualizacao": "2026-11-28T17:00:50Z",
-    "stars": 13,
+    "stars": 14,
     "versaoPadrao": "v0.4.8-windows",
     "tags": [
       "PS3",
@@ -1108,7 +1108,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Mario_Kart_Arcade_GP",
     "capaManual": null,
     "dataAtualizacao": "2026-12-14T10:14:18Z",
-    "stars": 127,
+    "stars": 128,
     "versaoPadrao": "v1.1.2",
     "tags": [
       "GC",
@@ -1131,7 +1131,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Sonic_Riders",
     "capaManual": null,
     "dataAtualizacao": "2026-12-12T07:03:02Z",
-    "stars": 122,
+    "stars": 123,
     "versaoPadrao": "v0.14.4",
     "tags": [
       "GC",
@@ -1177,7 +1177,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Soulcalibur_III",
     "capaManual": null,
     "dataAtualizacao": "2026-12-14T20:00:48Z",
-    "stars": 44,
+    "stars": 46,
     "versaoPadrao": "v0.5.0",
     "tags": [
       "PS2",
@@ -1200,7 +1200,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Ryū_ga_Gotoku_Kenzan!",
     "capaManual": null,
     "dataAtualizacao": "2026-12-09T19:28:51Z",
-    "stars": 97,
+    "stars": 98,
     "versaoPadrao": "v1.2.1",
     "tags": [
       "PS3",
@@ -1223,7 +1223,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Grand_Theft_Auto:_Liberty_City_Stories",
     "capaManual": null,
     "dataAtualizacao": "2026-12-03T11:20:44Z",
-    "stars": 140,
+    "stars": 143,
     "versaoPadrao": "v0.3.3",
     "tags": [
       "PS2",
@@ -1245,9 +1245,9 @@ const PORTS_DATABASE = [
     "descricao": "Port nativo não oficial para Windows de Demon's Souls (2020, remake de PS5). Executa sua própria cópia PPSA01341.",
     "termoBuscaCapa": "Demon's_Souls_(2020_video_game)",
     "capaManual": null,
-    "dataAtualizacao": "2026-12-15T16:25:10Z",
-    "stars": 631,
-    "versaoPadrao": "v0.2.2",
+    "dataAtualizacao": "2026-12-16T09:14:07Z",
+    "stars": 632,
+    "versaoPadrao": "v0.2.3",
     "tags": [
       "PS5",
       "AutoDiscover",
@@ -1269,7 +1269,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Metroid_Dread",
     "capaManual": null,
     "dataAtualizacao": "2026-12-13T16:22:45Z",
-    "stars": 537,
+    "stars": 536,
     "versaoPadrao": "v0.7.0",
     "tags": [
       "Switch",
@@ -1292,7 +1292,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "3D_Dot_Game_Heroes",
     "capaManual": null,
     "dataAtualizacao": "2026-12-06T16:32:46Z",
-    "stars": 119,
+    "stars": 120,
     "versaoPadrao": "v0.2.0-beta.7",
     "tags": [
       "PS3",
@@ -1338,7 +1338,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Ratchet_&_Clank_(2002_video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-12-14T20:52:03Z",
-    "stars": 298,
+    "stars": 301,
     "versaoPadrao": "sdk-v1.42.4",
     "tags": [
       "PS2",
@@ -1361,7 +1361,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Spider-Man:_Edge_of_Time",
     "capaManual": null,
     "dataAtualizacao": "2026-10-30T19:18:20Z",
-    "stars": 552,
+    "stars": 553,
     "versaoPadrao": "v1.1",
     "tags": [
       "XBOX360",
@@ -1383,9 +1383,9 @@ const PORTS_DATABASE = [
     "descricao": "Port nativo para Linux, Windows e Android de Shadow of the Colossus (PS2 USA), baseado em Celosia/PS2Recomp.",
     "termoBuscaCapa": "Shadow_of_the_Colossus",
     "capaManual": null,
-    "dataAtualizacao": "2026-12-15T13:00:28Z",
-    "stars": 112,
-    "versaoPadrao": "v1.2.35",
+    "dataAtualizacao": "2026-12-16T19:56:49Z",
+    "stars": 113,
+    "versaoPadrao": "v1.2.38",
     "tags": [
       "PS2",
       "AutoDiscover",
@@ -1406,9 +1406,9 @@ const PORTS_DATABASE = [
     "descricao": "Port nativo para PC de Gran Turismo 5 (PS3) sobre ps3recomp. Requer disco próprio (BCES00569 / BCUS98114).",
     "termoBuscaCapa": "Gran_Turismo_5",
     "capaManual": null,
-    "dataAtualizacao": "2026-12-15T18:25:44Z",
-    "stars": 169,
-    "versaoPadrao": "v0.1.242",
+    "dataAtualizacao": "2026-12-16T18:17:30Z",
+    "stars": 170,
+    "versaoPadrao": "v0.1.243",
     "tags": [
       "PS3",
       "AutoDiscover",
@@ -1452,7 +1452,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Downhill_Domination",
     "capaManual": null,
     "dataAtualizacao": "2026-11-25T00:36:53Z",
-    "stars": 306,
+    "stars": 308,
     "versaoPadrao": "v0.8.13",
     "tags": [
       "PS2",
@@ -1475,7 +1475,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Sonic_the_Hedgehog_(2006_video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-12-03T01:13:03Z",
-    "stars": 1057,
+    "stars": 1059,
     "versaoPadrao": "v1.0.1",
     "tags": [
       "XBOX360",
@@ -1566,9 +1566,9 @@ const PORTS_DATABASE = [
     "descricao": "Port nativo para Windows de Super Mario Odyssey via recompilação estática de instruções ARM64. Requer dump do jogo original.",
     "termoBuscaCapa": "Super_Mario_Odyssey",
     "capaManual": null,
-    "dataAtualizacao": "2026-12-16T04:22:31Z",
-    "stars": 925,
-    "versaoPadrao": "v1.4.9",
+    "dataAtualizacao": "2026-12-16T08:34:39Z",
+    "stars": 934,
+    "versaoPadrao": "v1.4.10",
     "tags": [
       "PC",
       "AutoDiscover",
@@ -1590,7 +1590,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Star_Fox_64",
     "capaManual": null,
     "dataAtualizacao": "2026-12-16T06:33:14Z",
-    "stars": 397,
+    "stars": 398,
     "versaoPadrao": "v1.3.1",
     "tags": [
       "Switch",
@@ -1613,7 +1613,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Infamous_2",
     "capaManual": null,
     "dataAtualizacao": "2026-12-02T06:58:00Z",
-    "stars": 406,
+    "stars": 407,
     "versaoPadrao": "v0.6.4",
     "tags": [
       "PS3",
@@ -1682,7 +1682,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Diablo_III:_Reaper_of_Souls",
     "capaManual": null,
     "dataAtualizacao": "2026-12-09T20:07:17Z",
-    "stars": 269,
+    "stars": 271,
     "versaoPadrao": "v0.7.9",
     "tags": [
       "PS4",
@@ -1705,7 +1705,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Resistance:_Fall_of_Man",
     "capaManual": null,
     "dataAtualizacao": "2026-12-15T09:22:49Z",
-    "stars": 176,
+    "stars": 177,
     "versaoPadrao": "v0.4.4-beta",
     "tags": [
       "PS3",
@@ -1751,7 +1751,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "God_of_War:_Ascension",
     "capaManual": null,
     "dataAtualizacao": "2026-12-10T16:07:14Z",
-    "stars": 248,
+    "stars": 249,
     "versaoPadrao": "v0.4.4",
     "tags": [
       "PS3",
@@ -1820,7 +1820,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "The_Last_Guardian",
     "capaManual": null,
     "dataAtualizacao": "2026-12-14T14:26:42Z",
-    "stars": 124,
+    "stars": 127,
     "versaoPadrao": "v0.22.0-release",
     "tags": [
       "PS4",
@@ -1843,7 +1843,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Ninja_Gaiden_II",
     "capaManual": null,
     "dataAtualizacao": "2026-12-15T21:47:33Z",
-    "stars": 426,
+    "stars": 428,
     "versaoPadrao": "v0.9.12",
     "tags": [
       "XBOX360",
@@ -1866,7 +1866,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Pokémon_Pokopia",
     "capaManual": null,
     "dataAtualizacao": "2026-12-15T02:55:14Z",
-    "stars": 1314,
+    "stars": 1320,
     "versaoPadrao": "v0.25.5",
     "tags": [
       "Switch",
@@ -1889,7 +1889,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Mario_Kart_8_Deluxe",
     "capaManual": null,
     "dataAtualizacao": "2026-12-12T19:14:13Z",
-    "stars": 151,
+    "stars": 152,
     "versaoPadrao": "v0.2.8",
     "tags": [
       "PC",
@@ -1956,9 +1956,9 @@ const PORTS_DATABASE = [
     "descricao": "Port nativo e recompilação estática não oficial de Killzone HD para PC moderno com suporte a controles atuais e taxa de quadros alta.",
     "termoBuscaCapa": "Killzone_(video_game)",
     "capaManual": null,
-    "dataAtualizacao": "2026-12-08T06:57:19Z",
+    "dataAtualizacao": "2026-12-16T14:42:11Z",
     "stars": 170,
-    "versaoPadrao": "v0.8.2",
+    "versaoPadrao": "deps-ffmpeg-9.0.3-vekta1",
     "tags": [
       "PS3",
       "AutoDiscover",
@@ -2003,7 +2003,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "From_Russia_with_Love_(video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-11-08T03:47:40Z",
-    "stars": 212,
+    "stars": 213,
     "versaoPadrao": "V2",
     "tags": [
       "XBOX",
@@ -2026,7 +2026,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Spider-Man_(2002_video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-11-05T01:16:10Z",
-    "stars": 40,
+    "stars": 39,
     "versaoPadrao": "v0.1.2",
     "tags": [
       "XBOX",
@@ -2141,7 +2141,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Nintendo_Switch",
     "capaManual": null,
     "dataAtualizacao": "2026-12-10T16:20:09Z",
-    "stars": 10912,
+    "stars": 10917,
     "versaoPadrao": "nightly",
     "tags": [
       "Switch",
@@ -2210,7 +2210,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Nintendo_Switch",
     "capaManual": null,
     "dataAtualizacao": "2026-11-04T20:05:33Z",
-    "stars": 539,
+    "stars": 540,
     "versaoPadrao": "v0.2.0",
     "tags": [
       "Switch",
@@ -2579,7 +2579,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Grand_Theft_Auto_IV",
     "capaManual": null,
     "dataAtualizacao": "2026-11-28T19:36:15Z",
-    "stars": 395,
+    "stars": 399,
     "versaoPadrao": "v0.6.0-beta",
     "tags": [
       "PC",
@@ -2738,9 +2738,9 @@ const PORTS_DATABASE = [
     "descricao": "Port nativo de Twisted Metal: Black (PS2) para PC x86-64 com altas taxas de quadros, suporte a widescreen, controles modernos e física automotiva preservada.",
     "termoBuscaCapa": "Twisted_Metal:_Black",
     "capaManual": null,
-    "dataAtualizacao": "2026-12-13T23:51:29Z",
+    "dataAtualizacao": "2026-12-16T20:40:41Z",
     "stars": 57,
-    "versaoPadrao": "v0.9.0",
+    "versaoPadrao": "v0.10.0",
     "tags": [
       "PS2",
       "AutoDiscover",
@@ -2762,7 +2762,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Grand_Theft_Auto_V",
     "capaManual": null,
     "dataAtualizacao": "2026-11-28T07:04:32Z",
-    "stars": 458,
+    "stars": 461,
     "versaoPadrao": "v0.5.0",
     "tags": [
       "XBOX360",
@@ -3126,7 +3126,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Monster_Hunter_Generations",
     "capaManual": null,
     "dataAtualizacao": "2026-12-14T18:03:34Z",
-    "stars": 942,
+    "stars": 947,
     "versaoPadrao": "0.22.4",
     "tags": [
       "Switch",
@@ -3149,7 +3149,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "God_of_War:_Chains_of_Olympus",
     "capaManual": null,
     "dataAtualizacao": "2026-12-13T13:26:13Z",
-    "stars": 244,
+    "stars": 246,
     "versaoPadrao": "v1.7.0",
     "tags": [
       "PSP",
@@ -3172,7 +3172,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "The_Legend_of_Zelda:_Tears_of_the_Kingdom",
     "capaManual": null,
     "dataAtualizacao": "2026-11-11T22:52:05Z",
-    "stars": 1004,
+    "stars": 1002,
     "versaoPadrao": "v0.4.0",
     "tags": [
       "Switch",
@@ -3287,7 +3287,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "F.E.A.R._(video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-11-06T17:57:52Z",
-    "stars": 66,
+    "stars": 67,
     "versaoPadrao": "v1.7.0",
     "tags": [
       "XBOX360",
@@ -3541,7 +3541,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Wipeout_Omega_Collection",
     "capaManual": null,
     "dataAtualizacao": "2026-12-07T15:07:29Z",
-    "stars": 457,
+    "stars": 458,
     "versaoPadrao": "windows-v0.2.81",
     "tags": [
       "PS4",
@@ -3725,7 +3725,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Luigi's_Mansion",
     "capaManual": null,
     "dataAtualizacao": "2026-12-02T00:11:02Z",
-    "stars": 406,
+    "stars": 407,
     "versaoPadrao": "v1.1.7",
     "tags": [
       "GC",
@@ -3935,7 +3935,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Infamous_Second_Son",
     "capaManual": null,
     "dataAtualizacao": "2026-12-06T17:34:20Z",
-    "stars": 208,
+    "stars": 207,
     "versaoPadrao": "v0.3.1",
     "tags": [
       "PS4",
@@ -4008,7 +4008,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Unicorn Overlord",
     "capaManual": null,
     "dataAtualizacao": "2026-12-15T21:29:31Z",
-    "stars": 332,
+    "stars": 333,
     "versaoPadrao": "v1.8.0",
     "tags": [
       "PS4",
@@ -4054,7 +4054,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Armored_Core_4",
     "capaManual": null,
     "dataAtualizacao": "2026-11-14T11:08:38Z",
-    "stars": 92,
+    "stars": 96,
     "versaoPadrao": "v0.7.0",
     "tags": [
       "PS3",
@@ -4191,7 +4191,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Armored Core For Answer",
     "capaManual": null,
     "dataAtualizacao": "2026-11-14T11:11:52Z",
-    "stars": 126,
+    "stars": 128,
     "versaoPadrao": "v0.7.6",
     "tags": [
       "PS3",
@@ -4237,7 +4237,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "GoldenEye_007_(1997_video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-10-23T10:15:03Z",
-    "stars": 479,
+    "stars": 480,
     "versaoPadrao": "1.0.2b",
     "tags": [
       "N64",
@@ -4354,7 +4354,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Dragon's_Crown",
     "capaManual": null,
     "dataAtualizacao": "2026-12-12T21:07:51Z",
-    "stars": 689,
+    "stars": 690,
     "versaoPadrao": "v2.0.0",
     "tags": [
       "PS4",
@@ -4453,7 +4453,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Dead_or_Alive_3",
     "capaManual": null,
     "dataAtualizacao": "2026-11-28T19:28:25Z",
-    "stars": 77,
+    "stars": 78,
     "versaoPadrao": "v0.8.2",
     "tags": [
       "XBOX",
@@ -4478,7 +4478,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Silent_Hill_(video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-12-15T02:06:40Z",
-    "stars": 974,
+    "stars": 975,
     "versaoPadrao": "uwp-alpha-3",
     "tags": [
       "PS1",
@@ -4577,7 +4577,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "The_Darkness_(video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-10-12T13:06:06Z",
-    "stars": 171,
+    "stars": 173,
     "versaoPadrao": "v0.9.8",
     "tags": [
       "XBOX360",
@@ -4602,7 +4602,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Colin_McRae_Rally_2.0",
     "capaManual": null,
     "dataAtualizacao": "2026-11-24T06:47:22Z",
-    "stars": 262,
+    "stars": 264,
     "versaoPadrao": "v1.9.1",
     "tags": [
       "PS1",
@@ -4626,7 +4626,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "GoldenEye_007_(1997_video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-12-12T10:38:36Z",
-    "stars": 138,
+    "stars": 140,
     "versaoPadrao": "v0.9.8d",
     "tags": [
       "XBOX360",
@@ -4873,7 +4873,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "FIFA_Street_(2012_video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-11-14T22:10:27Z",
-    "stars": 550,
+    "stars": 552,
     "versaoPadrao": "v2.1.5-online-beta",
     "tags": [
       "XBOX360",
@@ -4922,7 +4922,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Star_Fox_(1993_video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-11-18T13:45:19Z",
-    "stars": 169,
+    "stars": 170,
     "versaoPadrao": "0.2.0-beta.4",
     "tags": [
       "Retro",
@@ -5095,7 +5095,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "The_Order:_1886",
     "capaManual": null,
     "dataAtualizacao": "2026-12-02T05:43:52Z",
-    "stars": 325,
+    "stars": 326,
     "versaoPadrao": "v0.2.0",
     "tags": [
       "PS4",
@@ -5144,7 +5144,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Asura's_Wrath",
     "capaManual": null,
     "dataAtualizacao": "2026-12-13T23:25:26Z",
-    "stars": 203,
+    "stars": 204,
     "versaoPadrao": "v0.4.10",
     "tags": [
       "XBOX360",
@@ -5219,7 +5219,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Astro's_Playroom",
     "capaManual": null,
     "dataAtualizacao": "2026-12-12T11:24:37Z",
-    "stars": 63955,
+    "stars": 63961,
     "versaoPadrao": "v0.1.6",
     "tags": [
       "PS5",
@@ -5243,7 +5243,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Infamous_Second_Son",
     "capaManual": null,
     "dataAtualizacao": "2026-12-05T07:48:23Z",
-    "stars": 1348,
+    "stars": 1357,
     "versaoPadrao": "v2026.12.05-6eeab66",
     "tags": [
       "PS4",
@@ -5267,9 +5267,9 @@ const PORTS_DATABASE = [
     "descricao": "Port nativo para Windows do remake de Shadow of the Colossus (PS4, CUSA08809). Requer dump pessoal do jogo.",
     "termoBuscaCapa": "Shadow_of_the_Colossus_(2018_video_game)",
     "capaManual": null,
-    "dataAtualizacao": "2026-12-14T20:07:37Z",
-    "stars": 2214,
-    "versaoPadrao": "v0.80.1",
+    "dataAtualizacao": "2026-12-16T12:40:05Z",
+    "stars": 2224,
+    "versaoPadrao": "v0.80.2",
     "tags": [
       "PS4",
       "Sony",
@@ -5292,7 +5292,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Bloodborne",
     "capaManual": null,
     "dataAtualizacao": "2026-12-08T11:04:06Z",
-    "stars": 5980,
+    "stars": 5985,
     "versaoPadrao": "windows-v1.9.9",
     "tags": [
       "PS4",
@@ -5341,7 +5341,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "P.T._(video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-12-14T08:26:20Z",
-    "stars": 2651,
+    "stars": 2653,
     "versaoPadrao": "v1.1.3",
     "tags": [
       "PS4",
@@ -5414,7 +5414,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Uncharted:_The_Nathan_Drake_Collection",
     "capaManual": null,
     "dataAtualizacao": "2026-11-28T21:12:08Z",
-    "stars": 2476,
+    "stars": 2477,
     "versaoPadrao": "v0.3.16",
     "tags": [
       "PS4",
@@ -5512,7 +5512,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Silent_Hill_2",
     "capaManual": null,
     "dataAtualizacao": "2026-11-09T19:32:48Z",
-    "stars": 66,
+    "stars": 67,
     "versaoPadrao": "v1.03",
     "tags": [
       "PS2",
@@ -5536,7 +5536,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Castlevania:_Symphony_of_the_Night",
     "capaManual": null,
     "dataAtualizacao": "2026-12-04T01:51:42Z",
-    "stars": 1241,
+    "stars": 1242,
     "versaoPadrao": "v1.3.0p",
     "tags": [
       "PS1",
@@ -5609,7 +5609,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Tomb_Raider_(1996_video_game)",
     "capaManual": null,
     "dataAtualizacao": "2019-01-11T07:42:30Z",
-    "stars": 5177,
+    "stars": 5178,
     "versaoPadrao": "latest",
     "tags": [
       "PS1",
@@ -5681,7 +5681,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Ape_Escape_(video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-11-22T02:49:20Z",
-    "stars": 114,
+    "stars": 115,
     "versaoPadrao": "v0.5.11",
     "tags": [
       "PS1",
@@ -5754,7 +5754,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Sonic_Unleashed",
     "capaManual": null,
     "dataAtualizacao": "2026-10-16T15:00:00Z",
-    "stars": 5485,
+    "stars": 5487,
     "versaoPadrao": "v1.0.3",
     "tags": [
       "Xbox 360",
@@ -5779,7 +5779,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Skate_3",
     "capaManual": null,
     "dataAtualizacao": "2026-12-08T22:03:06Z",
-    "stars": 1878,
+    "stars": 1879,
     "versaoPadrao": "v2.1.1",
     "tags": [
       "Xbox 360",
@@ -5827,7 +5827,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Forza_Horizon",
     "capaManual": null,
     "dataAtualizacao": "2026-11-20T02:38:00Z",
-    "stars": 1125,
+    "stars": 1127,
     "versaoPadrao": "v0.9.5",
     "tags": [
       "Xbox 360",
@@ -5851,7 +5851,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Dante's_Inferno_(video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-12-07T11:47:03Z",
-    "stars": 1036,
+    "stars": 1039,
     "versaoPadrao": "v0.8.8-beta",
     "tags": [
       "Xbox 360",
@@ -5875,7 +5875,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Fable_II",
     "capaManual": null,
     "dataAtualizacao": "2026-11-15T20:38:46Z",
-    "stars": 765,
+    "stars": 766,
     "versaoPadrao": "1.6.1",
     "tags": [
       "Xbox 360",
@@ -5923,7 +5923,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Crackdown_(video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-12-12T16:30:58Z",
-    "stars": 173,
+    "stars": 174,
     "versaoPadrao": "v1.0.0",
     "tags": [
       "Xbox 360",
@@ -5974,7 +5974,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Burnout_Revenge",
     "capaManual": null,
     "dataAtualizacao": "2026-11-23T17:48:22Z",
-    "stars": 400,
+    "stars": 401,
     "versaoPadrao": "v0.4.19",
     "tags": [
       "Xbox 360",
@@ -5998,7 +5998,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Lost_Odyssey",
     "capaManual": null,
     "dataAtualizacao": "2026-11-25T11:29:34Z",
-    "stars": 1108,
+    "stars": 1111,
     "versaoPadrao": "v1.2.0",
     "tags": [
       "Xbox 360",
@@ -6070,7 +6070,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Ninja_Gaiden_Black",
     "capaManual": null,
     "dataAtualizacao": "2026-12-15T18:11:35Z",
-    "stars": 452,
+    "stars": 455,
     "versaoPadrao": "v1.1.9",
     "tags": [
       "Xbox",
@@ -6143,7 +6143,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Jet_Set_Radio_Future",
     "capaManual": null,
     "dataAtualizacao": "2026-12-14T17:05:44Z",
-    "stars": 352,
+    "stars": 353,
     "versaoPadrao": "v0.6.11",
     "tags": [
       "Xbox",
@@ -6190,7 +6190,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Midnight_Club:_Los_Angeles",
     "capaManual": null,
     "dataAtualizacao": "2026-10-29T15:55:01Z",
-    "stars": 256,
+    "stars": 255,
     "versaoPadrao": "v1.0.14",
     "tags": [
       "Xbox 360",
@@ -6214,7 +6214,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "The_Legend_of_Zelda:_Twilight_Princess",
     "capaManual": null,
     "dataAtualizacao": "2026-10-16T22:00:00Z",
-    "stars": 6688,
+    "stars": 6693,
     "versaoPadrao": "v2.0.3",
     "tags": [
       "GameCube",
@@ -6239,7 +6239,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "The_Legend_of_Zelda:_The_Wind_Waker_HD",
     "capaManual": null,
     "dataAtualizacao": "2026-12-11T16:44:40Z",
-    "stars": 2015,
+    "stars": 2021,
     "versaoPadrao": "devel-build",
     "tags": [
       "Nintendo",
@@ -6264,7 +6264,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "The_Legend_of_Zelda:_Majora's_Mask",
     "capaManual": null,
     "dataAtualizacao": "2026-10-16T23:53:00Z",
-    "stars": 7822,
+    "stars": 7823,
     "versaoPadrao": "v1.2.2",
     "tags": [
       "N64",
@@ -6289,7 +6289,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "The_Legend_of_Zelda:_Ocarina_of_Time",
     "capaManual": null,
     "dataAtualizacao": "2026-12-07T04:34:05Z",
-    "stars": 6256,
+    "stars": 6255,
     "versaoPadrao": "9.3.2",
     "tags": [
       "N64",
@@ -6338,7 +6338,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Banjo-Kazooie_(video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-09-25T14:00:00Z",
-    "stars": 2168,
+    "stars": 2169,
     "versaoPadrao": "v1.0.2",
     "tags": [
       "N64",
@@ -6362,7 +6362,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Mario_Kart_64",
     "capaManual": null,
     "dataAtualizacao": "2026-02-25T02:26:04Z",
-    "stars": 2528,
+    "stars": 2526,
     "versaoPadrao": "1.0.0",
     "tags": [
       "N64",
@@ -6511,7 +6511,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Conker's_Bad_Fur_Day",
     "capaManual": null,
     "dataAtualizacao": "2026-08-27T21:23:42Z",
-    "stars": 42,
+    "stars": 43,
     "versaoPadrao": "v0.1.0-beta",
     "tags": [
       "N64",
@@ -6535,7 +6535,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Donkey_Kong_64",
     "capaManual": null,
     "dataAtualizacao": "2026-09-30T17:00:00Z",
-    "stars": 612,
+    "stars": 611,
     "versaoPadrao": "v1.0.3",
     "tags": [
       "N64",
@@ -6559,7 +6559,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Diddy_Kong_Racing",
     "capaManual": null,
     "dataAtualizacao": "2026-12-06T18:49:19Z",
-    "stars": 287,
+    "stars": 288,
     "versaoPadrao": "Version1.0.18",
     "tags": [
       "N64",
@@ -6632,7 +6632,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Sonic_Mania",
     "capaManual": null,
     "dataAtualizacao": "2026-10-15T10:00:00Z",
-    "stars": 852,
+    "stars": 854,
     "versaoPadrao": "v1.1.1",
     "tags": [
       "Sega",
@@ -6660,7 +6660,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Sonic_the_Hedgehog_(1991_video_game)",
     "capaManual": null,
     "dataAtualizacao": "2025-11-02T00:48:00Z",
-    "stars": 1174,
+    "stars": 1175,
     "versaoPadrao": "1.3.3",
     "tags": [
       "Sega",
@@ -6708,7 +6708,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Street_Fighter_Alpha_2",
     "capaManual": null,
     "dataAtualizacao": "2026-12-15T02:33:17Z",
-    "stars": 357,
+    "stars": 359,
     "versaoPadrao": "test-2026-12-14-macos",
     "tags": [
       "Arcade",
@@ -6732,7 +6732,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Call_of_Duty_3",
     "capaManual": null,
     "dataAtualizacao": "2026-10-21T10:09:04Z",
-    "stars": 469,
+    "stars": 468,
     "versaoPadrao": "v0.5.0",
     "tags": [
       "Xbox 360",
@@ -6756,7 +6756,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Call_of_Duty:_Modern_Warfare_2",
     "capaManual": null,
     "dataAtualizacao": "2026-12-15T17:32:36Z",
-    "stars": 244,
+    "stars": 245,
     "versaoPadrao": "v0.9.10",
     "tags": [
       "Xbox 360",
@@ -6903,7 +6903,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Deadly_Premonition",
     "capaManual": null,
     "dataAtualizacao": "2026-10-03T19:32:08Z",
-    "stars": 202,
+    "stars": 203,
     "versaoPadrao": "v2.0.14",
     "tags": [
       "Xbox 360",
@@ -6951,7 +6951,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Need_for_Speed:_Most_Wanted_(2005_video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-10-28T22:20:44Z",
-    "stars": 270,
+    "stars": 272,
     "versaoPadrao": "v1.0.2",
     "tags": [
       "Xbox 360",
@@ -7164,9 +7164,9 @@ const PORTS_DATABASE = [
     "descricao": "Port nativo para PC de SVR 2011 com modo WWE Universe, física de mesas e cadeiras aprimorada.",
     "termoBuscaCapa": "WWE_SmackDown_vs._Raw_2011",
     "capaManual": null,
-    "dataAtualizacao": "2026-12-08T05:12:30Z",
+    "dataAtualizacao": "2026-12-16T14:32:53Z",
     "stars": 214,
-    "versaoPadrao": "v2.2.7.1",
+    "versaoPadrao": "v2.2.8",
     "tags": [
       "Xbox 360",
       "THQ",
@@ -7352,7 +7352,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Peter_Jackson's_King_Kong",
     "capaManual": null,
     "dataAtualizacao": "2026-12-01T02:47:48Z",
-    "stars": 319,
+    "stars": 323,
     "versaoPadrao": "v2.1.4",
     "tags": [
       "Xbox 360",
@@ -7471,9 +7471,9 @@ const PORTS_DATABASE = [
     "descricao": "Recompilação estática de Perfect Dark Zero com mira por mouse, 120 FPS e suporte a telas ultrawide.",
     "termoBuscaCapa": "Perfect_Dark_Zero",
     "capaManual": null,
-    "dataAtualizacao": "2026-12-11T16:14:03Z",
+    "dataAtualizacao": "2026-12-16T18:25:42Z",
     "stars": 114,
-    "versaoPadrao": "2.5",
+    "versaoPadrao": "2.6",
     "tags": [
       "Xbox 360",
       "Rare",
@@ -7520,7 +7520,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Banjo-Kazooie:_Nuts_%26_Bolts",
     "capaManual": null,
     "dataAtualizacao": "2026-12-02T23:25:49Z",
-    "stars": 263,
+    "stars": 264,
     "versaoPadrao": "gonnatakeasmallbreak",
     "tags": [
       "Xbox 360",
@@ -7543,7 +7543,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Destroy_All_Humans!_Path_of_the_Furon",
     "capaManual": null,
     "dataAtualizacao": "2026-08-24T04:41:11Z",
-    "stars": 59,
+    "stars": 60,
     "versaoPadrao": "new",
     "tags": [
       "Xbox 360",
@@ -7613,7 +7613,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "God_of_War_III",
     "capaManual": null,
     "dataAtualizacao": "2026-12-15T03:07:43Z",
-    "stars": 5171,
+    "stars": 5174,
     "versaoPadrao": "windows-v3.3.0",
     "tags": [
       "PS4",
@@ -8054,7 +8054,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Mega_Man_X4",
     "capaManual": null,
     "dataAtualizacao": "2026-11-27T08:42:19Z",
-    "stars": 152,
+    "stars": 153,
     "versaoPadrao": "v1.0.38-alpha.1",
     "tags": [
       "PS1",
@@ -8102,7 +8102,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Burnout_2:_Point_of_Impact",
     "capaManual": null,
     "dataAtualizacao": "2026-12-14T18:03:53Z",
-    "stars": 55,
+    "stars": 56,
     "versaoPadrao": "v1.17.1",
     "tags": [
       "Xbox",
@@ -8171,7 +8171,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "The_Lord_of_the_Rings:_The_Two_Towers_(video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-12-08T00:13:39Z",
-    "stars": 121,
+    "stars": 122,
     "versaoPadrao": "2.0.4",
     "tags": [
       "Xbox",
@@ -8194,7 +8194,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Tom_Clancy's_Splinter_Cell:_Double_Agent",
     "capaManual": null,
     "dataAtualizacao": "2026-11-30T17:26:21Z",
-    "stars": 552,
+    "stars": 554,
     "versaoPadrao": "V4",
     "tags": [
       "Xbox",
@@ -8289,7 +8289,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Conker's_Bad_Fur_Day",
     "capaManual": null,
     "dataAtualizacao": "2026-11-19T02:38:18Z",
-    "stars": 361,
+    "stars": 363,
     "versaoPadrao": "V0.1.7",
     "tags": [
       "N64",
@@ -8428,7 +8428,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Pok%C3%A9mon_Snap",
     "capaManual": null,
     "dataAtualizacao": "2026-11-30T23:16:06Z",
-    "stars": 150,
+    "stars": 151,
     "versaoPadrao": "v1.1.9",
     "tags": [
       "N64",
@@ -8496,9 +8496,9 @@ const PORTS_DATABASE = [
     "descricao": "Port nativo com Dash Rendar, a Batalha de Hoth em 60 FPS e controles modernos no Windows.",
     "termoBuscaCapa": "Star_Wars:_Shadows_of_the_Empire_(video_game)",
     "capaManual": null,
-    "dataAtualizacao": "2026-12-01T11:26:14Z",
-    "stars": 80,
-    "versaoPadrao": "0.9.9",
+    "dataAtualizacao": "2026-12-16T14:46:57Z",
+    "stars": 81,
+    "versaoPadrao": "0.9.10",
     "tags": [
       "N64",
       "LucasArts",
@@ -8520,7 +8520,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Bomberman_64_(1997_video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-10-16T18:00:00Z",
-    "stars": 317,
+    "stars": 316,
     "versaoPadrao": "v1.0.0",
     "tags": [
       "N64",
@@ -8543,7 +8543,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Mega_Man_Legends_(video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-04-30T20:35:04Z",
-    "stars": 295,
+    "stars": 294,
     "versaoPadrao": "v0.9.1",
     "tags": [
       "N64",
@@ -8566,7 +8566,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Snowboard_Kids_2",
     "capaManual": null,
     "dataAtualizacao": "2026-10-17T21:17:34Z",
-    "stars": 119,
+    "stars": 120,
     "versaoPadrao": "v2.0.2",
     "tags": [
       "N64",
@@ -8612,7 +8612,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Duke_Nukem:_Zero_Hour",
     "capaManual": null,
     "dataAtualizacao": "2025-11-01T22:11:40Z",
-    "stars": 213,
+    "stars": 214,
     "versaoPadrao": "0.0.3",
     "tags": [
       "N64",
@@ -8635,7 +8635,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "The_Legend_of_Zelda:_The_Wind_Waker",
     "capaManual": null,
     "dataAtualizacao": "2026-12-13T05:01:01Z",
-    "stars": 733,
+    "stars": 734,
     "versaoPadrao": "v0.14.0",
     "tags": [
       "GameCube",
@@ -8706,7 +8706,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Super_Mario_Galaxy",
     "capaManual": null,
     "dataAtualizacao": "2026-11-23T23:15:40Z",
-    "stars": 734,
+    "stars": 735,
     "versaoPadrao": "v2.0.0-beta.1",
     "tags": [
       "Wii",
@@ -8821,9 +8821,9 @@ const PORTS_DATABASE = [
     "descricao": "Recompilação estática completa do remake de Link's Awakening (Switch 2019) gerando binário nativo para PC Windows, macOS e Linux a 120+ FPS.",
     "termoBuscaCapa": "The_Legend_of_Zelda:_Link's_Awakening_(2019_video_game)",
     "capaManual": null,
-    "dataAtualizacao": "2026-12-16T04:28:20Z",
-    "stars": 2726,
-    "versaoPadrao": "test-1031-fairy-bottle",
+    "dataAtualizacao": "2026-12-16T19:12:17Z",
+    "stars": 2730,
+    "versaoPadrao": "test-1038-ocarina-song",
     "tags": [
       "Switch",
       "Nintendo",
@@ -8847,7 +8847,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "The_Legend_of_Zelda:_Breath_of_the_Wild",
     "capaManual": null,
     "dataAtualizacao": "2026-10-16T19:00:00Z",
-    "stars": 2531,
+    "stars": 2532,
     "versaoPadrao": "v1.5.0-decomp",
     "tags": [
       "Switch",
@@ -8897,7 +8897,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Super_Smash_Bros._Ultimate",
     "capaManual": null,
     "dataAtualizacao": "2026-10-21T15:36:48Z",
-    "stars": 650,
+    "stars": 653,
     "versaoPadrao": "runtime-daa0938",
     "tags": [
       "Switch",
@@ -8993,7 +8993,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Pok%C3%A9mon_HeartGold_and_SoulSilver",
     "capaManual": null,
     "dataAtualizacao": "2026-10-18T08:12:50Z",
-    "stars": 151,
+    "stars": 152,
     "versaoPadrao": "v0.4.2",
     "tags": [
       "Nintendo DS",
@@ -9062,7 +9062,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Super_Mario_World",
     "capaManual": null,
     "dataAtualizacao": "2026-12-09T18:21:21Z",
-    "stars": 213,
+    "stars": 214,
     "versaoPadrao": "v0.15.17",
     "tags": [
       "SNES",
@@ -9086,7 +9086,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Super_Metroid",
     "capaManual": null,
     "dataAtualizacao": "2026-12-16T02:12:10Z",
-    "stars": 183,
+    "stars": 186,
     "versaoPadrao": "v0.4.19",
     "tags": [
       "SNES",
@@ -9109,7 +9109,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Mega_Man_X_(video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-12-09T18:23:56Z",
-    "stars": 257,
+    "stars": 259,
     "versaoPadrao": "v2.4.17",
     "tags": [
       "SNES",
@@ -9155,7 +9155,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Need_for_Speed_II",
     "capaManual": null,
     "dataAtualizacao": "2024-03-16T22:56:02Z",
-    "stars": 807,
+    "stars": 808,
     "versaoPadrao": "v1.4.0",
     "tags": [
       "PC",
@@ -9227,7 +9227,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Darkwatch",
     "capaManual": null,
     "dataAtualizacao": "2026-12-10T01:51:18Z",
-    "stars": 269,
+    "stars": 270,
     "versaoPadrao": "v0.8.4",
     "tags": [
       "XBOX",
@@ -9300,7 +9300,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "The_Legend_of_Zelda:_The_Minish_Cap",
     "capaManual": null,
     "dataAtualizacao": "2026-10-18T14:30:00Z",
-    "stars": 950,
+    "stars": 952,
     "versaoPadrao": "v1.1.0",
     "tags": [
       "GBA",
@@ -9372,7 +9372,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Black_(video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-10-25T17:58:10Z",
-    "stars": 1066,
+    "stars": 1068,
     "versaoPadrao": "V3",
     "tags": [
       "XBOX",
@@ -9395,7 +9395,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "The_Legend_of_Zelda:_Breath_of_the_Wild",
     "capaManual": null,
     "dataAtualizacao": "2026-12-10T21:58:27Z",
-    "stars": 5989,
+    "stars": 6019,
     "versaoPadrao": "nightly",
     "tags": [
       "Switch",
