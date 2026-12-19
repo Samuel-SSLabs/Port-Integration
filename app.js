@@ -453,6 +453,119 @@ const LOCAL_COVERS_SET = new Set(LOCAL_COVERS_MANIFEST);
 
 const PORTS_DATABASE = [
   {
+    "id": "fcip-xexrecomp-pc",
+    "nome": "FCIP XEXRecomp",
+    "console": "XBOX360",
+    "consoleNome": "Xbox 360",
+    "codigoJogo": "XBOX360-FCIPXEXREC",
+    "status": "Totalmente Jogável",
+    "statusTipo": "jogavel",
+    "repo": "TGP482/FCIP-XEXRecomp",
+    "repoUrl": "https://github.com/TGP482/FCIP-XEXRecomp",
+    "descricao": "An unofficial PC port of Far Cry Instincts: Predator via static recompilation.",
+    "termoBuscaCapa": "FCIP XEXRecomp",
+    "capaManual": null,
+    "dataAtualizacao": "2026-11-27T19:35:52Z",
+    "stars": 121,
+    "versaoPadrao": "V2",
+    "tags": [
+      "XBOX360",
+      "AutoDiscover",
+      "Binário Disponível",
+      "C++"
+    ]
+  },
+  {
+    "id": "halo2-decompiled-pc",
+    "nome": "Halo2 Decompiled",
+    "console": "XBOX",
+    "consoleNome": "Xbox Clássico",
+    "codigoJogo": "XBOX-HALO2DECOM",
+    "status": "Em Desenvolvimento Ativo",
+    "statusTipo": "wip",
+    "repo": "kirklandsig/halo2-decompiled",
+    "repoUrl": "https://github.com/kirklandsig/halo2-decompiled",
+    "descricao": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
+    "termoBuscaCapa": "Halo2 Decompiled",
+    "capaManual": null,
+    "dataAtualizacao": "2026-12-15T21:17:10Z",
+    "stars": 194,
+    "versaoPadrao": "port-screenshots-2026-12-15",
+    "tags": [
+      "XBOX",
+      "AutoDiscover",
+      "C++"
+    ]
+  },
+  {
+    "id": "newblitz-pc",
+    "nome": "Newblitz",
+    "console": "N64",
+    "consoleNome": "Nintendo 64",
+    "codigoJogo": "N64-NEWBLITZ",
+    "status": "Totalmente Jogável",
+    "statusTipo": "jogavel",
+    "repo": "blitzrecomp/newblitz",
+    "repoUrl": "https://github.com/blitzrecomp/newblitz",
+    "descricao": "New Blitz 2027: NFL Blitz 2000 rebuilt to run natively (N64Recomp). Bring your own cartridge.",
+    "termoBuscaCapa": "Newblitz",
+    "capaManual": null,
+    "dataAtualizacao": "2026-12-18T23:18:25Z",
+    "stars": 10,
+    "versaoPadrao": "v1.1.1",
+    "tags": [
+      "N64",
+      "AutoDiscover",
+      "Binário Disponível",
+      "C++"
+    ]
+  },
+  {
+    "id": "gta-6-kytyps5-gta6-gtavi-pc",
+    "nome": "GTA 6 KytyPS5 GTA6 GTAVI",
+    "console": "PS5",
+    "consoleNome": "PlayStation 5",
+    "codigoJogo": "PS5-GTA6KYTYPS",
+    "status": "Totalmente Jogável",
+    "statusTipo": "jogavel",
+    "repo": "OwlIntensify/GTA-6-KytyPS5-GTA6-GTAVI",
+    "repoUrl": "https://github.com/OwlIntensify/GTA-6-KytyPS5-GTA6-GTAVI",
+    "descricao": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
+    "termoBuscaCapa": "GTA 6 KytyPS5 GTA6 GTAVI",
+    "capaManual": null,
+    "dataAtualizacao": "2026-12-17T19:45:55Z",
+    "stars": 96,
+    "versaoPadrao": "v2.0.1",
+    "tags": [
+      "PS5",
+      "AutoDiscover",
+      "Binário Disponível"
+    ]
+  },
+  {
+    "id": "sonic06-recomp-pc",
+    "nome": "Sonic The Hedgehog",
+    "console": "PS3",
+    "consoleNome": "PlayStation 3",
+    "codigoJogo": "BLES-00028",
+    "status": "Totalmente Jogável",
+    "statusTipo": "jogavel",
+    "repo": "solvaris-studio/sonic06-recomp",
+    "repoUrl": "https://github.com/solvaris-studio/sonic06-recomp",
+    "descricao": "Soleanna (sonic06-recomp): an unofficial PC port of Sonic the Hedgehog (2006), PS3 version, by static recompilation. No game files included: the launcher builds it from your own disc.",
+    "termoBuscaCapa": "Sonic The Hedgehog",
+    "capaManual": null,
+    "dataAtualizacao": "2026-11-27T20:33:45Z",
+    "stars": 29,
+    "versaoPadrao": "v0.4.0",
+    "tags": [
+      "PS3",
+      "AutoDiscover",
+      "Binário Disponível",
+      "C#"
+    ]
+  },
+  {
     "id": "orbitalspcrecomp-pc",
     "nome": "Orbitals",
     "console": "PC",
