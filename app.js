@@ -453,6 +453,189 @@ const LOCAL_COVERS_SET = new Set(LOCAL_COVERS_MANIFEST);
 
 const PORTS_DATABASE = [
   {
+    "id": "ghwor-ultimate-edition-pc",
+    "nome": "GHWoR Ultimate Edition",
+    "console": "XBOX360",
+    "consoleNome": "Xbox 360",
+    "codigoJogo": "XBOX360-GHWORULTIM",
+    "status": "Totalmente Jogável",
+    "statusTipo": "jogavel",
+    "repo": "ElGuslml/GHWoR-Ultimate-Edition",
+    "repoUrl": "https://github.com/ElGuslml/GHWoR-Ultimate-Edition",
+    "descricao": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
+    "termoBuscaCapa": "GHWoR Ultimate Edition",
+    "capaManual": null,
+    "dataAtualizacao": "2026-12-23T00:28:30Z",
+    "stars": 154,
+    "versaoPadrao": "v2.2.0",
+    "tags": [
+      "XBOX360",
+      "AutoDiscover",
+      "Binário Disponível",
+      "C++"
+    ]
+  },
+  {
+    "id": "fcip-xexrecomp-pc",
+    "nome": "FCIP XEXRecomp",
+    "console": "XBOX360",
+    "consoleNome": "Xbox 360",
+    "codigoJogo": "XBOX360-FCIPXEXREC",
+    "status": "Totalmente Jogável",
+    "statusTipo": "jogavel",
+    "repo": "TGP482/FCIP-XEXRecomp",
+    "repoUrl": "https://github.com/TGP482/FCIP-XEXRecomp",
+    "descricao": "An unofficial PC port of Far Cry Instincts: Predator via static recompilation.",
+    "termoBuscaCapa": "FCIP XEXRecomp",
+    "capaManual": null,
+    "dataAtualizacao": "2026-11-27T19:35:52Z",
+    "stars": 129,
+    "versaoPadrao": "V2",
+    "tags": [
+      "XBOX360",
+      "AutoDiscover",
+      "Binário Disponível",
+      "C++"
+    ]
+  },
+  {
+    "id": "halo2-decompiled-pc",
+    "nome": "Halo2 Decompiled",
+    "console": "XBOX",
+    "consoleNome": "Xbox Clássico",
+    "codigoJogo": "XBOX-HALO2DECOM",
+    "status": "Em Desenvolvimento Ativo",
+    "statusTipo": "wip",
+    "repo": "kirklandsig/halo2-decompiled",
+    "repoUrl": "https://github.com/kirklandsig/halo2-decompiled",
+    "descricao": "Halo 2 decompilation (decomp) for the original Xbox: a matching decompilation of the retail game into C/C++ source, rebuilt byte for byte, toward native PC, Linux and handheld ports. Contributors welcome. Source only; bring your own disc.",
+    "termoBuscaCapa": "Halo2 Decompiled",
+    "capaManual": null,
+    "dataAtualizacao": "2026-12-24T08:30:43Z",
+    "stars": 211,
+    "versaoPadrao": "port-test-windows-2026-12-24e",
+    "tags": [
+      "XBOX",
+      "AutoDiscover",
+      "Binário Disponível",
+      "C++"
+    ]
+  },
+  {
+    "id": "newblitz-pc",
+    "nome": "Newblitz",
+    "console": "N64",
+    "consoleNome": "Nintendo 64",
+    "codigoJogo": "N64-NEWBLITZ",
+    "status": "Totalmente Jogável",
+    "statusTipo": "jogavel",
+    "repo": "blitzrecomp/newblitz",
+    "repoUrl": "https://github.com/blitzrecomp/newblitz",
+    "descricao": "New Blitz 2027: NFL Blitz 2000 rebuilt to run natively (N64Recomp). Bring your own cartridge.",
+    "termoBuscaCapa": "Newblitz",
+    "capaManual": null,
+    "dataAtualizacao": "2026-12-18T23:18:25Z",
+    "stars": 12,
+    "versaoPadrao": "v1.1.1",
+    "tags": [
+      "N64",
+      "AutoDiscover",
+      "Binário Disponível",
+      "C++"
+    ]
+  },
+  {
+    "id": "celosia-pc",
+    "nome": "Celosia",
+    "console": "PS2",
+    "consoleNome": "PlayStation 2",
+    "codigoJogo": "SCUS-97472",
+    "status": "Jogável (Source Port)",
+    "statusTipo": "jogavel",
+    "repo": "HenryKun55/celosia",
+    "repoUrl": "https://github.com/HenryKun55/celosia",
+    "descricao": "Native port of Shadow of the Colossus (PS2) to macOS and PS Vita: static recompilation with PS2Recomp, a native Metal/OpenGL renderer, and a decompilation in progress",
+    "termoBuscaCapa": "Celosia",
+    "capaManual": null,
+    "dataAtualizacao": "2026-12-24T06:05:38Z",
+    "stars": 107,
+    "versaoPadrao": "v0.3.0",
+    "tags": [
+      "PS2",
+      "AutoDiscover",
+      "C++"
+    ]
+  },
+  {
+    "id": "metropolismania-pc-pc",
+    "nome": "Metropolismania",
+    "console": "PS2",
+    "consoleNome": "PlayStation 2",
+    "codigoJogo": "SLUS-20377",
+    "status": "Totalmente Jogável",
+    "statusTipo": "jogavel",
+    "repo": "koaque/Metropolismania-PC",
+    "repoUrl": "https://github.com/koaque/Metropolismania-PC",
+    "descricao": "Metropolismania PC: a native PC port of Metropolismania (PS2) by static recompilation with PS2Recomp. Bring your own disc.",
+    "termoBuscaCapa": "Metropolismania",
+    "capaManual": null,
+    "dataAtualizacao": "2026-12-23T00:55:27Z",
+    "stars": 11,
+    "versaoPadrao": "v1.0.2",
+    "tags": [
+      "PS2",
+      "AutoDiscover",
+      "Binário Disponível",
+      "C++"
+    ]
+  },
+  {
+    "id": "kessen2-recomp-pc",
+    "nome": "Kessen2",
+    "console": "PS2",
+    "consoleNome": "PlayStation 2",
+    "codigoJogo": "SLUS-20275",
+    "status": "Totalmente Jogável",
+    "statusTipo": "jogavel",
+    "repo": "nacholuver1/Kessen2-Recomp",
+    "repoUrl": "https://github.com/nacholuver1/Kessen2-Recomp",
+    "descricao": "Kessen II (PS2) static recompilation to native PC, built with PS2Recomp. Bring your own disc. AI-assisted.",
+    "termoBuscaCapa": "Kessen2",
+    "capaManual": null,
+    "dataAtualizacao": "2026-12-13T22:05:06Z",
+    "stars": 10,
+    "versaoPadrao": "v1.0.3",
+    "tags": [
+      "PS2",
+      "AutoDiscover",
+      "Binário Disponível",
+      "C++"
+    ]
+  },
+  {
+    "id": "sonic06-recomp-pc",
+    "nome": "Sonic The Hedgehog",
+    "console": "PS3",
+    "consoleNome": "PlayStation 3",
+    "codigoJogo": "BLES-00028",
+    "status": "Totalmente Jogável",
+    "statusTipo": "jogavel",
+    "repo": "solvaris-studio/sonic06-recomp",
+    "repoUrl": "https://github.com/solvaris-studio/sonic06-recomp",
+    "descricao": "Soleanna (sonic06-recomp): an unofficial PC port of Sonic the Hedgehog (2006), PS3 version, by static recompilation. No game files included: the launcher builds it from your own disc.",
+    "termoBuscaCapa": "Sonic The Hedgehog",
+    "capaManual": null,
+    "dataAtualizacao": "2026-11-27T20:33:45Z",
+    "stars": 29,
+    "versaoPadrao": "v0.4.0",
+    "tags": [
+      "PS3",
+      "AutoDiscover",
+      "Binário Disponível",
+      "C#"
+    ]
+  },
+  {
     "id": "orbitalspcrecomp-pc",
     "nome": "Orbitals",
     "console": "PC",
@@ -2141,7 +2324,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Nintendo_Switch",
     "capaManual": null,
     "dataAtualizacao": "2026-12-24T01:03:24Z",
-    "stars": 11026,
+    "stars": 11027,
     "versaoPadrao": "nightly",
     "tags": [
       "Switch",
@@ -2671,7 +2854,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Medal_of_Honor:_European_Assault",
     "capaManual": null,
     "dataAtualizacao": "2026-12-24T01:46:16Z",
-    "stars": 41,
+    "stars": 42,
     "versaoPadrao": "v0.9.4-beta",
     "tags": [
       "XBOX",
@@ -4404,7 +4587,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Star_Wars:_Episode_III_–_Revenge_of_the_Sith_(video_game)",
     "capaManual": null,
     "dataAtualizacao": "2026-11-07T01:24:38Z",
-    "stars": 155,
+    "stars": 156,
     "versaoPadrao": "v0.6.0",
     "tags": [
       "XBOX",
@@ -6264,7 +6447,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "The_Legend_of_Zelda:_Majora's_Mask",
     "capaManual": null,
     "dataAtualizacao": "2026-10-16T23:53:00Z",
-    "stars": 7842,
+    "stars": 7843,
     "versaoPadrao": "v1.2.2",
     "tags": [
       "N64",
@@ -7613,7 +7796,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "God_of_War_III",
     "capaManual": null,
     "dataAtualizacao": "2026-12-15T03:07:43Z",
-    "stars": 5228,
+    "stars": 5229,
     "versaoPadrao": "windows-v3.3.0",
     "tags": [
       "PS4",
@@ -9395,7 +9578,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "The_Legend_of_Zelda:_Breath_of_the_Wild",
     "capaManual": null,
     "dataAtualizacao": "2026-12-23T12:31:38Z",
-    "stars": 6202,
+    "stars": 6203,
     "versaoPadrao": "nightly",
     "tags": [
       "Switch",
