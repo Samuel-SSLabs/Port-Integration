@@ -453,6 +453,29 @@ const LOCAL_COVERS_SET = new Set(LOCAL_COVERS_MANIFEST);
 
 const PORTS_DATABASE = [
   {
+    "id": "anachronic-pc",
+    "nome": "Anachronic",
+    "console": "XONE",
+    "consoleNome": "Xbox Series X/S",
+    "codigoJogo": "XONE-ANACHRONIC",
+    "status": "Totalmente Jogável",
+    "statusTipo": "jogavel",
+    "repo": "anachronic-build/anachronic",
+    "repoUrl": "https://github.com/anachronic-build/anachronic",
+    "descricao": "Install Anachronic (by LITH) continues from VODKA 0.9.2 (by skuza) for the GTA VI PC port. It is a standalone Windows x64 fork of larp, an Xbox Series compatibility layer, and runs the title from a copy you supply. The goal is better CPU performance in crowded areas, especially on lower-end processors, without cutting visual fidelity.",
+    "termoBuscaCapa": "Anachronic",
+    "capaManual": null,
+    "dataAtualizacao": "2026-12-24T22:40:49Z",
+    "stars": 22,
+    "versaoPadrao": "anachronic",
+    "tags": [
+      "XONE",
+      "AutoDiscover",
+      "Binário Disponível",
+      "Rust"
+    ]
+  },
+  {
     "id": "ghwor-ultimate-edition-pc",
     "nome": "GHWoR Ultimate Edition",
     "console": "XBOX360",
