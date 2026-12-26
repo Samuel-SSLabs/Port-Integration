@@ -1,25 +1,47 @@
 [
   {
-    "id": "anachronic-pc",
-    "nome": "Anachronic",
-    "console": "XONE",
-    "consoleNome": "Xbox Series X/S",
-    "codigoJogo": "XONE-ANACHRONIC",
+    "id": "alliance-redial-pc",
+    "nome": "Alliance Redial",
+    "console": "XBOX",
+    "consoleNome": "Xbox Clássico",
+    "codigoJogo": "XBOX-ALLIANCERE",
     "status": "Totalmente Jogável",
     "statusTipo": "jogavel",
-    "repo": "anachronic-build/anachronic",
-    "repoUrl": "https://github.com/anachronic-build/anachronic",
-    "descricao": "Install Anachronic (by LITH) continues from VODKA 0.9.2 (by skuza) for the GTA VI PC port. It is a standalone Windows x64 fork of larp, an Xbox Series compatibility layer, and runs the title from a copy you supply. The goal is better CPU performance in crowded areas, especially on lower-end processors, without cutting visual fidelity.",
-    "termoBuscaCapa": "Anachronic",
+    "repo": "Stargate-Redial/alliance-redial",
+    "repoUrl": "https://github.com/Stargate-Redial/alliance-redial",
+    "descricao": "Stargate SG-1: The Alliance, the unreleased 2005 Xbox game, playable on PC. Native Windows port on UT2004 (OldUnreal): up to 4K, widescreen FOV, mouse & keyboard or controller, online multiplayer with bots, auto-updates.",
+    "termoBuscaCapa": "Alliance Redial",
     "capaManual": null,
-    "dataAtualizacao": "2026-12-24T22:40:49Z",
-    "stars": 22,
-    "versaoPadrao": "anachronic",
+    "dataAtualizacao": "2026-12-17T14:06:08Z",
+    "stars": 84,
+    "versaoPadrao": "v0.2.3",
     "tags": [
-      "XONE",
+      "XBOX",
+      "AutoDiscover",
+      "Binário Disponível"
+    ]
+  },
+  {
+    "id": "sk8pcport-pc",
+    "nome": "Skate",
+    "console": "PS3",
+    "consoleNome": "PlayStation 3",
+    "codigoJogo": "PS3-SK8PCPORT",
+    "status": "Totalmente Jogável",
+    "statusTipo": "jogavel",
+    "repo": "5C8/sk8pcport",
+    "repoUrl": "https://github.com/5C8/sk8pcport",
+    "descricao": "Native PC port of Skate (2007) for Windows and Linux with online multiplayer, a lobby browser and in-game chat. Built from a decompilation. Requires your own Xbox 360 or PS3 copy of Skate.",
+    "termoBuscaCapa": "Skate",
+    "capaManual": null,
+    "dataAtualizacao": "2026-12-25T21:53:23Z",
+    "stars": 10,
+    "versaoPadrao": "v1.0.2",
+    "tags": [
+      "PS3",
       "AutoDiscover",
       "Binário Disponível",
-      "Rust"
+      "C++"
     ]
   }
 ]

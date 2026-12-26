@@ -453,6 +453,51 @@ const LOCAL_COVERS_SET = new Set(LOCAL_COVERS_MANIFEST);
 
 const PORTS_DATABASE = [
   {
+    "id": "alliance-redial-pc",
+    "nome": "Alliance Redial",
+    "console": "XBOX",
+    "consoleNome": "Xbox Clássico",
+    "codigoJogo": "XBOX-ALLIANCERE",
+    "status": "Totalmente Jogável",
+    "statusTipo": "jogavel",
+    "repo": "Stargate-Redial/alliance-redial",
+    "repoUrl": "https://github.com/Stargate-Redial/alliance-redial",
+    "descricao": "Stargate SG-1: The Alliance, the unreleased 2005 Xbox game, playable on PC. Native Windows port on UT2004 (OldUnreal): up to 4K, widescreen FOV, mouse & keyboard or controller, online multiplayer with bots, auto-updates.",
+    "termoBuscaCapa": "Alliance Redial",
+    "capaManual": null,
+    "dataAtualizacao": "2026-12-17T14:06:08Z",
+    "stars": 84,
+    "versaoPadrao": "v0.2.3",
+    "tags": [
+      "XBOX",
+      "AutoDiscover",
+      "Binário Disponível"
+    ]
+  },
+  {
+    "id": "sk8pcport-pc",
+    "nome": "Skate",
+    "console": "PS3",
+    "consoleNome": "PlayStation 3",
+    "codigoJogo": "PS3-SK8PCPORT",
+    "status": "Totalmente Jogável",
+    "statusTipo": "jogavel",
+    "repo": "5C8/sk8pcport",
+    "repoUrl": "https://github.com/5C8/sk8pcport",
+    "descricao": "Native PC port of Skate (2007) for Windows and Linux with online multiplayer, a lobby browser and in-game chat. Built from a decompilation. Requires your own Xbox 360 or PS3 copy of Skate.",
+    "termoBuscaCapa": "Skate",
+    "capaManual": null,
+    "dataAtualizacao": "2026-12-25T21:53:23Z",
+    "stars": 10,
+    "versaoPadrao": "v1.0.2",
+    "tags": [
+      "PS3",
+      "AutoDiscover",
+      "Binário Disponível",
+      "C++"
+    ]
+  },
+  {
     "id": "anachronic-pc",
     "nome": "Anachronic",
     "console": "XONE",
@@ -6592,7 +6637,7 @@ const PORTS_DATABASE = [
     "termoBuscaCapa": "Star_Fox_64",
     "capaManual": null,
     "dataAtualizacao": "2026-10-16T11:00:00Z",
-    "stars": 2176,
+    "stars": 2177,
     "versaoPadrao": "v2.0.0",
     "tags": [
       "N64",
